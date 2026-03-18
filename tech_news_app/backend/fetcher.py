@@ -121,3 +121,5 @@ def summarize_article_with_gemini(url: str, snippet: str) -> str:
     except Exception as e:
          print(f"Gemini error: {e}")
          return "Error generating AI summary."
+
+         # asdfasdfa
